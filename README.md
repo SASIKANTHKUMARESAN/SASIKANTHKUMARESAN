@@ -3,7 +3,7 @@
 
 # SASIKANTH K
 
-![GitHub Profile](./profile-banner.png)
+![GitHub Profile](./a_polished_dark_futuristic_tech_themed_github_pro.png)
 
 </div>
 
