@@ -3,7 +3,7 @@
 
 # SASIKANTH K
 
-![GitHub Profile](./profile-banner)
+![GitHub Profile](./profile-banner.png.png)
 
 </div>
 
