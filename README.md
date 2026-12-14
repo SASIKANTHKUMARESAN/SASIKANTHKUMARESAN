@@ -1,3 +1,15 @@
+
+<div align="center">
+
+# SASIKANTH K
+
+![GitHub Profile](./profile-banner.png)
+
+</div>
+
+
+
+
 # Hi, I'm Sasikanth K 👋
 
 ### Electronics and Communication Engineering Student | Machine Learning | Signal Processing | Embedded Systems
